@@ -1,39 +1,9 @@
-import { image } from 'framer-motion/client';
-import { assets } from './assets';
-import { Mail } from 'lucide-react';
-
 export const leadershipData = {
-  // presidential: [
-  //   {
-  //     id: 'p1',
-  //     name: 'Dr. Evelyn Moss',
-  //     position: 'President & Chief Ecologist',
-  //     bio: 'Evelyn has spent over 20 years researching micro-ecosystems and forest floor dynamics. She founded Earth’s Ants to bridge the gap between microscopic biodiversity and global conservation policies.',
-  //     imagePlaceholder: assets.images.leadership.evelynMoss,
-  //     socials: { twitter: '#', linkedin: '#', email: 'evelyn@earthsants.org' }
-  //   },
-  //   {
-  //     id: 'p2',
-  //     name: 'Arthur Clay',
-  //     position: 'Vice President of Operations',
-  //     bio: 'With a background in environmental law and non-profit administration, Arthur oversees our global branches and drives tactical coordination with international conservation bodies.',
-  //     imagePlaceholder: assets.images.leadership.arthurClay,
-  //     socials: { twitter: '#', linkedin: '#', email: 'arthur@earthsants.org' }
-  //   },
-  //   {
-  //     id: 'p2',
-  //     name: 'Arthur Clay',
-  //     position: 'Vice President of Operations',
-  //     bio: 'With a background in environmental law and non-profit administration, Arthur oversees our global branches and drives tactical coordination with international conservation bodies.',
-  //     imagePlaceholder: assets.images.leadership.arthurClay,
-  //     socials: { twitter: '#', linkedin: '#', email: 'arthur@earthsants.org' }
-  //   }
-  // ],
   advisory: [
   {
   id: 'a1',
-  name: 'PROF. DR. MD. ZILLUR RAHMAN',
-  position: '(Founding Advisor)',
+  name: 'Prof. Dr. Md. Zillur Rahman',
+  position: 'Founding Advisor',
   bio: 'PhD in Geotechnical Earthquake Engineering (UBC, Canada). MSc in Geological Engineering (UT, Netherlands). BSc & MSc in Geology (DU). Engineering Geologist and Professor, Department of Disaster Science and Climate Resilience, University of Dhaka. Former Dean, Faculty of Earth and Environmental Sciences, University of Dhaka.',
   imagePlaceholder: '/Zillur.jpg',
   socials: {
@@ -42,8 +12,8 @@ export const leadershipData = {
 },
     {
   id: 'a2',
-  name: 'PROF. MOHAMMED JAMAL UDDIN',
-  position: '(Founding Advisor)',
+  name: 'Prof. Mohammed Jamal Uddin',
+  position: 'Founding Advisor',
   bio: 'Professor, Department of Environmental Sciences. Director, Students Counselling and Guidance Centre, Jahangirnagar University.',
   imagePlaceholder: '/jamal.jpeg',
   socials: {
@@ -52,19 +22,19 @@ export const leadershipData = {
 },
     {
       id: 'a3',
-      name: 'SOHAG AN NAFIS',
-      position: '(THEMATIC ADVISOR - LEGAL & INTERNATIONAL AFFAIRS)',
+      name: 'Sohag An Nafis',
+      position: 'Thematic Advisor, Legal & International Affairs',
       bio: 'Country Director (Bangladesh), Global Entrepreneurship Bootcamp; Trainer- English Speaking, NDF BD (National Debate Federation Bangladesh); Founder Chairman, Saidpur Debate Federation',
       imagePlaceholder: '/Sohag.png',
       socials: { email: 'snafis238@gmail.com', }
     },
     {
       id: 'a4',
-      name: 'DR. NAVIN YADAV',
-      position: '(COUNTRY ADVISOR - NEPAL)',
+      name: 'Dr. Navin Yadav',
+      position: 'Country Advisor, Nepal',
       bio: 'Medical Officer, Civil Service Hospital, Nepal; Founder President, Nepalese Medical Students Association, Bangladesh; Charter President, Kathmandu Ramechhap Leo Club; Former Intern Doctor, Popular Medical College & Hospital, Bangladesh',
       imagePlaceholder: '/Nav.jpg',
-      socials: { email: 'https://www.instagram.com/naya_navin?fbclid=IwY2xjawT02hNwZG9mBWV4dG4DYWVtAjEwAGJyaWQRMWsxdk5jUkwxcDdlUWFMOHlzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeWru4e_bussVGkhNCL0figs2uaAhPHItKXhTI5S0WZrMsTtWL2h86yR2b3Ys_aem_0jWtwauL7TfXfA6ltpSPTQ', }
+      socials: { instagram: 'https://www.instagram.com/naya_navin', }
     }
     
   ],
@@ -72,21 +42,21 @@ export const leadershipData = {
     {
       id: 'e1',
       name: 'Md. Mirajul Islam',
-      position: 'CEO-Chief Executive Officer',
+      position: 'Chief Executive Officer (CEO)',
       imagePlaceholder: '/miraj.jpg',
       socials: { linkedin: 'https://www.linkedin.com/in/mirajulislam003/', email: 'mirajul.communications@gmail.com' }
     },
      {
       id: 'e2',
       name: 'Rafi Ahamed Fida',
-      position: 'CTO-Chief Technology Officer',
+      position: 'Chief Technology Officer (CTO)',
       imagePlaceholder: '/Rafi.jpg',
       socials: { linkedin: 'https://www.linkedin.com/in/rafiahamed001/', email: 'fidaahamed15@gmail.com' }
     },
     {
       id: 'e3',
       name: 'Nuren Tasnim',
-      position: 'COO-Chief Operating Officer',
+      position: 'Chief Operating Officer (COO)',
       imagePlaceholder: '/Nur.jpg',
       socials: { linkedin: 'https://www.linkedin.com/in/nuren-tasnim/', email: 'tasnim.zeezpay@gmail.com'}
 
@@ -94,7 +64,7 @@ export const leadershipData = {
     {
       id: 'e4',
       name: 'Noshin Tanzim Authoi',
-      position: 'CMO-Chief Marketing Officer',
+      position: 'Chief Marketing Officer (CMO)',
       imagePlaceholder: '/authoi.jpg',
       socials: { linkedin: 'https://www.linkedin.com/in/noshin-tanzim-authoi/', email: 'mpr.earthsants@gmail.com'}
 
@@ -102,7 +72,7 @@ export const leadershipData = {
     {
       id: 'e5',
       name: 'Akib Ahmed Talukder',
-      position: 'CRO-Chief Research Officer',
+      position: 'Chief Research Officer (CRO)',
       imagePlaceholder: '/akib.jpg',
       socials: { linkedin: 'https://www.linkedin.com/in/akib-ahmed-talukder-649674312/', email: 'dept.respub.earthsants@gmail.com'}
 
@@ -110,7 +80,7 @@ export const leadershipData = {
      {
       id: 'e6',
       name: 'Md Shahnoor Mridul',
-      position: 'CCO-Chief Convening Officer',
+      position: 'Chief Convening Officer (CCO)',
       imagePlaceholder: '/mridul.jpg',
       socials: { linkedin: 'https://www.linkedin.com/in/md-shahnoor-mridul-09m/', email: 'eo.earthsants@gmail.com'}
 
@@ -118,7 +88,7 @@ export const leadershipData = {
     {
       id: 'e7',
       name: 'Ratul Ghosh',
-      position: 'CPO-Chief Publications Officer',
+      position: 'Chief Publications Officer (CPO)',
       imagePlaceholder: '/ratul.jpg',
       socials: { linkedin: 'https://www.linkedin.com/in/ratul-ghosh-7bb172377/', email: 'dept.respub.earthsants@gmail.com'}
 
@@ -126,7 +96,7 @@ export const leadershipData = {
     {
       id: 'e8',
       name: 'Nowshin Sharmily',
-      position: 'CLO-Chief Legal Officer',
+      position: 'Chief Legal Officer (CLO)',
       imagePlaceholder: '/nowshin.jpg',
       socials: { linkedin: 'https://www.linkedin.com/in/nowshin-sarmily-9679b627b/', email: 'nsharmily65@gmail.com'}
 

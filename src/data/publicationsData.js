@@ -4,7 +4,7 @@ export const publicationsData = [
   {
     id: 1,
     title: 'The Changing Rhythm of Rain: A Necessary Evil?',
-    description: 'An insightful publication from Earth\'s Ants Foundation addressing critical ecological and environmental challenges.',
+    description: '',
     date: 'Recent',
     imagePlaceholder: assets.images.publications[0],
     ctaText: 'Read Article',
@@ -13,7 +13,7 @@ export const publicationsData = [
   {
     id: 2,
     title: 'War can even change what was once called Home',
-    description: 'An insightful publication from Earth\'s Ants Foundation addressing critical ecological and environmental challenges.',
+    description: '',
     date: 'Recent',
     imagePlaceholder: assets.images.publications[1],
     ctaText: 'Read Article',
@@ -22,7 +22,7 @@ export const publicationsData = [
   {
     id: 3,
     title: 'International Plastic Bag Free Day: Why the Fight Against Plastic Bags Still Matters',
-    description: 'An insightful publication from Earth\'s Ants Foundation addressing critical ecological and environmental challenges.',
+    description: '',
     date: 'Recent',
     imagePlaceholder: assets.images.publications[2],
     ctaText: 'Read Article',
@@ -31,7 +31,7 @@ export const publicationsData = [
   {
     id: 4,
     title: 'The map is blurring; we\'re drawing around our coastlines with rising water, not ink',
-    description: 'An insightful publication from Earth\'s Ants Foundation addressing critical ecological and environmental challenges.',
+    description: '',
     date: 'Recent',
     imagePlaceholder: assets.images.publications[3],
     ctaText: 'Read Article',

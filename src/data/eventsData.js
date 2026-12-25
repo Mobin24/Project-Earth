@@ -405,3 +405,9 @@ export const eventsData = [
     "externalUrl": null
   }
 ];
+
+// Shown on the home page, in this order. The first one is the large card.
+const FEATURED = [9, 4, 21, 16, 3, 6];
+export const featuredEvents = FEATURED.map((id) => eventsData.find((event) => event.id === id));
+
+export const eventYears = (event) => event.date.match(/20\d\d/g) || [];
