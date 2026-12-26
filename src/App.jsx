@@ -1,5 +1,6 @@
-import { useEffect } from 'react';
-import { HashRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+import { lazy, Suspense, useEffect } from 'react';
+import { HashRouter as Router, Outlet, Routes, Route, useLocation } from 'react-router-dom';
+import ContentProvider from './components/ContentProvider';
 import Navbar from './components/Navbar';
 import SponsorTicker from './components/SponsorTicker';
 import Footer from './components/Footer';
@@ -8,6 +9,9 @@ import About from './pages/About';
 import Events from './pages/Events';
 import GetInvolved from './pages/GetInvolved';
 import { scrollToId } from './lib/scroll';
+
+// Loaded only when someone opens /admin, so visitors do not download it
+const Admin = lazy(() => import('./admin/Admin'));
 
 // Go to the linked section, or to the top of a new page
 function ScrollManager() {
@@ -20,21 +24,32 @@ function ScrollManager() {
   return null;
 }
 
-export default function App() {
+function Site() {
   return (
-    <Router>
+    <ContentProvider>
       <Navbar />
       <main>
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/events" element={<Events />} />
-          <Route path="/get-involved" element={<GetInvolved />} />
-        </Routes>
+        <Outlet />
       </main>
       <SponsorTicker />
       <Footer />
       <ScrollManager />
+    </ContentProvider>
+  );
+}
+
+export default function App() {
+  return (
+    <Router>
+      <Routes>
+        <Route element={<Site />}>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/events" element={<Events />} />
+          <Route path="/get-involved" element={<GetInvolved />} />
+        </Route>
+        <Route path="/admin/*" element={<Suspense fallback={null}><Admin /><ScrollManager /></Suspense>} />
+      </Routes>
     </Router>
   );
 }

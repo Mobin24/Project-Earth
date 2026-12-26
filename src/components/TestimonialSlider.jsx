@@ -1,11 +1,15 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { testimonialsData } from '../data/testimonialsData';
+import { useContent } from '../lib/content';
 import Img from './Img';
 
 export default function TestimonialSlider() {
-  const [current, setCurrent] = useState(0);
-  const active = testimonialsData[current];
+  const { testimonials } = useContent();
+  const [chosen, setCurrent] = useState(0);
+  const current = Math.min(chosen, testimonials.length - 1);
+  const active = testimonials[current];
+
+  if (!active) return null;
 
   return (
     <section id="testimonials" className="py-20 sm:py-28">
@@ -25,11 +29,11 @@ export default function TestimonialSlider() {
             </blockquote>
             <figcaption className="mt-8 max-w-2xl">
               <p className="text-lg font-semibold">{active.author}</p>
-              <p className="mt-1 leading-relaxed text-ink-soft">{active.position}</p>
+              <p className="mt-1 leading-relaxed text-ink-soft">{active.author_title}</p>
             </figcaption>
           </motion.figure>
           <ul className="grid grid-cols-4 gap-3 lg:col-span-4 lg:grid-cols-1 lg:gap-1">
-            {testimonialsData.map((item, i) => (
+            {testimonials.map((item, i) => (
               <li key={item.id}>
                 <button
                   type="button"

@@ -1,14 +1,19 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
-import { eventsData, featuredEvents } from '../data/eventsData';
+import { useContent } from '../lib/content';
 import SectionHeading from './SectionHeading';
 import EventCard from './EventCard';
 import DetailModal from './DetailModal';
 
 export default function EventsSection() {
   const [active, setActive] = useState(null);
-  const [lead, ...rest] = featuredEvents;
+  const { events } = useContent();
+  const [lead, ...rest] = events
+    .filter((event) => event.featured_order)
+    .sort((a, b) => a.featured_order - b.featured_order);
+
+  if (!lead) return null;
 
   return (
     <section id="events" className="py-20 sm:py-28">
@@ -16,7 +21,7 @@ export default function EventsSection() {
         <SectionHeading
           title="Events and impact"
           text="Campus programs, policy roundtables, study circles and national campaigns."
-          action={<Link to="/events" className="btn btn-primary">All {eventsData.length} events <ArrowRight size={17} /></Link>}
+          action={<Link to="/events" className="btn btn-primary">All {events.length} events <ArrowRight size={17} /></Link>}
         />
         <div className="grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
           <div className="sm:col-span-2 lg:row-span-2">

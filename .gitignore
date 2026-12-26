@@ -34,3 +34,6 @@ dist-ssr
 *.bak
 extracted_docx*/
 extract_*.py
+
+# Supabase command line files
+supabase/.temp

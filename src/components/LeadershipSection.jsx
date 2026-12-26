@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Mail } from 'lucide-react';
-import { leadershipData } from '../data/leadershipData';
+import { useContent } from '../lib/content';
 import SectionHeading from './SectionHeading';
 import Img from './Img';
 
@@ -27,7 +27,7 @@ function InstagramIcon() {
 }
 
 function Socials({ member }) {
-  const { linkedin, instagram, email } = member.socials;
+  const { linkedin, instagram, email } = member;
   const links = [
     linkedin && { href: linkedin, label: 'LinkedIn', icon: <LinkedInIcon /> },
     instagram && { href: instagram, label: 'Instagram', icon: <InstagramIcon /> },
@@ -68,7 +68,12 @@ function Bio({ text }) {
 }
 
 export default function LeadershipSection() {
-  const [tab, setTab] = useState('advisory');
+  const { team } = useContent();
+  const [chosen, setTab] = useState(null);
+  const filled = tabs.filter(({ id }) => team.some((member) => member.section === id));
+  const tab = chosen ?? filled[0]?.id;
+
+  if (!tab) return null;
 
   return (
     <section id="leadership" className="bg-mist py-20 sm:py-28">
@@ -77,7 +82,7 @@ export default function LeadershipSection() {
           title="The people behind it"
           action={
             <div className="flex flex-wrap gap-2">
-              {tabs.map(({ id, label }) => (
+              {filled.map(({ id, label }) => (
                 <button
                   key={id}
                   type="button"
@@ -92,16 +97,16 @@ export default function LeadershipSection() {
           }
         />
         <ul className="grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 lg:grid-cols-4">
-          {leadershipData[tab].map((member) => (
+          {team.filter((member) => member.section === tab).map((member) => (
             <li key={member.id}>
               <Img
-                src={member.imagePlaceholder}
+                src={member.image}
                 alt={tab === 'departments' ? '' : member.name}
                 sizes="(min-width: 1024px) 290px, 50vw"
                 className={`w-full rounded-2xl bg-white object-cover object-top ${tab === 'departments' ? 'aspect-square' : 'aspect-[4/5]'}`}
               />
               <h3 className="mt-4 text-lg leading-snug sm:text-xl">{member.name}</h3>
-              <p className="mt-1 text-[0.9375rem] font-medium leading-snug text-leaf">{member.position}</p>
+              <p className="mt-1 text-[0.9375rem] font-medium leading-snug text-leaf">{member.job_title}</p>
               {member.bio && <Bio text={member.bio} />}
               <Socials member={member} />
             </li>

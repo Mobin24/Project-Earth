@@ -2,10 +2,12 @@ import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import { navigationItems } from '../data/navigation';
+import { useContent } from '../lib/content';
 import { scrollToId } from '../lib/scroll';
 
 export default function Navbar() {
   const location = useLocation();
+  const { logos } = useContent().pages;
   const [scrolled, setScrolled] = useState(false);
   const [section, setSection] = useState(null);
   // The menu belongs to the page it was opened on, so following a link closes it
@@ -53,7 +55,7 @@ export default function Navbar() {
     <header className={`fixed inset-x-0 top-0 z-40 transition-colors duration-300 ${open ? 'bg-forest' : solid ? 'border-b border-ink/10 bg-paper' : 'border-b border-transparent'}`}>
       <div className={`wrap flex h-[4.5rem] items-center justify-between ${solid ? '' : 'on-dark'}`}>
         <Link to="/" onClick={() => onNavigate('/')} aria-label="Earth's Ants, home">
-          <img src={solid ? '/img/logo-dark.webp' : '/img/logo-light.webp'} alt="Earth's Ants" className="h-11 w-auto" />
+          <img src={solid ? logos.dark : logos.light} alt="Earth's Ants" className="h-11 w-auto" />
         </Link>
 
         <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">

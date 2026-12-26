@@ -1,15 +1,15 @@
 import { useState } from 'react';
-import { eventsData, eventYears } from '../data/eventsData';
+import { eventYears, useContent } from '../lib/content';
 import PageHeader from '../components/PageHeader';
 import EventCard from '../components/EventCard';
 import DetailModal from '../components/DetailModal';
 
-const years = [...new Set(eventsData.flatMap(eventYears))].sort().reverse();
-
 export default function Events() {
+  const all = useContent().events;
+  const years = [...new Set(all.flatMap(eventYears))].sort().reverse();
   const [year, setYear] = useState('All');
   const [active, setActive] = useState(null);
-  const events = year === 'All' ? eventsData : eventsData.filter((event) => eventYears(event).includes(year));
+  const events = year === 'All' ? all : all.filter((event) => eventYears(event).includes(year));
 
   return (
     <>
@@ -28,7 +28,7 @@ export default function Events() {
                 {option}
               </button>
             ))}
-            <p className="ml-2 text-ink-soft" role="status">{events.length} events</p>
+            <p className="ml-2 text-ink-soft" role="status">{events.length} {events.length === 1 ? 'event' : 'events'}</p>
           </div>
           <div className="grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
             {events.map((event) => <EventCard key={event.id} event={event} onOpen={setActive} />)}

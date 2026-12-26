@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { animate, useInView, useReducedMotion } from 'framer-motion';
-import { impactStats } from '../data/organization';
+import { useContent } from '../lib/content';
 
 function CountUp({ value }) {
   const ref = useRef(null);
@@ -22,11 +22,13 @@ function CountUp({ value }) {
 }
 
 export default function ImpactStats() {
+  const { stats } = useContent();
+
   return (
     <div className="wrap pb-10">
       <dl className="grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-4">
-        {impactStats.map((stat) => (
-          <div key={stat.label} className="flex flex-col-reverse border-t border-ink/20 pt-5">
+        {stats.map((stat) => (
+          <div key={stat.id} className="flex flex-col-reverse border-t border-ink/20 pt-5">
             <dt className="mt-2 text-ink-soft">{stat.label}</dt>
             <dd className="font-display text-5xl font-semibold tabular-nums tracking-tight text-leaf sm:text-6xl">
               <CountUp value={stat.value} />{stat.suffix}

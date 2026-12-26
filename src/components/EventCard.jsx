@@ -16,7 +16,7 @@ export default function EventCard({ event, onOpen, large = false }) {
           </span>
         )}
       </span>
-      <span className="mt-4 block text-sm font-semibold text-leaf">{event.date}</span>
+      <span className="mt-4 block text-sm font-semibold text-leaf">{event.date_label}</span>
       <span className={`mt-1 block font-display font-semibold tracking-tight text-ink decoration-leaf/50 decoration-2 underline-offset-4 group-hover:underline ${large ? 'text-2xl leading-tight sm:text-3xl' : 'text-xl leading-snug'}`}>
         {event.title}
       </span>

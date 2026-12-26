@@ -56,7 +56,7 @@ function Gallery({ images, title }) {
   );
 }
 
-// item: { title, date, description, images, externalUrl }
+// item: { title, date_label, description, images, external_url }
 export default function DetailModal({ item, onClose }) {
   const dialog = useRef(null);
 
@@ -82,13 +82,13 @@ export default function DetailModal({ item, onClose }) {
         <button type="button" onClick={onClose} aria-label="Close" className="absolute right-3 top-3 z-10 grid h-11 w-11 place-items-center rounded-full bg-white text-ink hover:bg-sprout">
           <X size={20} />
         </button>
-        <Gallery images={item.images} title={item.title} />
+        {item.images.length > 0 && <Gallery images={item.images} title={item.title} />}
         <div className="p-6 sm:p-10">
-          {item.date && <p className="text-sm font-semibold text-leaf">{item.date}</p>}
+          {item.date_label && <p className="text-sm font-semibold text-leaf">{item.date_label}</p>}
           <h2 className="mt-2 text-2xl leading-tight sm:text-3xl">{item.title}</h2>
           <p className="mt-4 whitespace-pre-line text-base leading-relaxed text-ink-soft sm:text-lg">{item.description}</p>
-          {item.externalUrl && (
-            <a href={item.externalUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary mt-8">
+          {item.external_url && (
+            <a href={item.external_url} target="_blank" rel="noopener noreferrer" className="btn btn-primary mt-8">
               Visit website <ExternalLink size={16} />
             </a>
           )}
