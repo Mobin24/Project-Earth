@@ -1,4 +1,186 @@
 {
+  "faqs": [
+    {
+      "id": 1,
+      "page": "/about",
+      "answer": "Earth's Ants is a youth-led environmental organization from Bangladesh, founded in 2021. We work on climate education, research, innovation and community action.",
+      "keywords": "about, organization, organisation, ngo, founded, started, history, year, songothon, porichoy, সংগঠন, পরিচয়, প্রতিষ্ঠা, শুরু",
+      "question": "What is Earth's Ants?",
+      "answer_bn": "Earth's Ants বাংলাদেশের তরুণদের নেতৃত্বে পরিচালিত একটি পরিবেশ সংগঠন। এর যাত্রা শুরু ২০২১ সালে। আমরা জলবায়ু শিক্ষা, গবেষণা, উদ্ভাবন ও সামাজিক উদ্যোগ নিয়ে কাজ করি।",
+      "suggested": true,
+      "question_bn": "Earth's Ants কী?"
+    },
+    {
+      "id": 2,
+      "page": "/about#mission-vision",
+      "answer": "Our work has four parts: climate education, research and innovation, community action, and a global youth network.",
+      "keywords": "activities, activity, programs, programmes, projects, mission, vision, goal, climate, environment, kaj, karjokrom, কাজ, কার্যক্রম, লক্ষ্য, প্রকল্প, জলবায়ু, পরিবেশ",
+      "question": "What kind of work do you do?",
+      "answer_bn": "আমাদের কাজ চার ভাগে: জলবায়ু শিক্ষা, গবেষণা ও উদ্ভাবন, সামাজিক উদ্যোগ এবং আন্তর্জাতিক তরুণ নেটওয়ার্ক।",
+      "suggested": false,
+      "question_bn": "আপনারা কী কী কাজ করেন?"
+    },
+    {
+      "id": 3,
+      "page": "/get-involved?tab=member",
+      "answer": "Open the Join us page, choose Member, fill in the form and send it. Our team will contact you within 2 business days.",
+      "keywords": "join, joining, membership, apply, application, register, registration form, sign up, enroll, sodosso, jog, jogdan, hobo, সদস্য, সদস্যপদ, যোগ, যোগদান, আবেদন, নিবন্ধন ফর্ম",
+      "question": "How do I become a member?",
+      "answer_bn": "Join us পেজে গিয়ে Member বেছে নিন, ফর্মটি পূরণ করে পাঠান। আমাদের টিম ২ কর্মদিবসের মধ্যে আপনার সঙ্গে যোগাযোগ করবে।",
+      "suggested": true,
+      "question_bn": "কীভাবে সদস্য হব?"
+    },
+    {
+      "id": 4,
+      "page": "/get-involved?tab=volunteer",
+      "answer": "Open the Join us page and choose Volunteer. You can pick the area you like, such as climate education, research, creative media or events.",
+      "keywords": "volunteering, volunteers, help, internship, intern, work with you, shecchasebok, স্বেচ্ছাসেবক, ভলান্টিয়ার, ইন্টার্ন",
+      "question": "How can I volunteer?",
+      "answer_bn": "Join us পেজে গিয়ে Volunteer বেছে নিন। জলবায়ু শিক্ষা, গবেষণা, ক্রিয়েটিভ মিডিয়া বা ইভেন্টের মতো পছন্দের ক্ষেত্র বেছে নিতে পারবেন।",
+      "suggested": true,
+      "question_bn": "কীভাবে স্বেচ্ছাসেবক হব?"
+    },
+    {
+      "id": 5,
+      "page": null,
+      "answer": "Our team contacts applicants within 2 business days. If you have not heard from us, write to {email}.",
+      "keywords": "reply, response, wait, waiting, how long, status, answer, confirmation, applied, uttor, kobe, উত্তর, সাড়া, অপেক্ষা, কবে",
+      "question": "When will I hear back after applying?",
+      "answer_bn": "আমাদের টিম ২ কর্মদিবসের মধ্যে যোগাযোগ করে। এর মধ্যে সাড়া না পেলে {email} ঠিকানায় লিখুন।",
+      "suggested": false,
+      "question_bn": "আবেদনের পর কবে উত্তর পাব?"
+    },
+    {
+      "id": 6,
+      "page": "/#contact",
+      "answer": "For GreenFluence 2026, a school or college team pays BDT 150 and a university team pays BDT 310. I do not have other details about fees, age limits or certificates here. Please send us a message and our team will tell you.",
+      "keywords": "fees, cost, charge, money, free, payment, taka, khoroch, requirement, requirements, eligibility, eligible, certificates, boyosh, lagbe, ফি, খরচ, টাকা, বয়স, যোগ্যতা, সার্টিফিকেট, সনদ",
+      "question": "Is there a fee, an age limit or a certificate?",
+      "answer_bn": "GreenFluence 2026-এ স্কুল ও কলেজ দলের ফি ১৫০ টাকা, আর বিশ্ববিদ্যালয় দলের ফি ৩১০ টাকা। অন্য ফি, বয়সসীমা বা সার্টিফিকেটের তথ্য আমার কাছে নেই। আমাদের মেসেজ পাঠান, টিম আপনাকে জানাবে।",
+      "suggested": false,
+      "question_bn": "কোনো ফি, বয়সসীমা বা সার্টিফিকেট আছে কি?"
+    },
+    {
+      "id": 7,
+      "page": "/get-involved?tab=sponsor",
+      "answer": "Open the Join us page and choose Sponsor. Tell us about your organization and our team will contact you. You can also write to {email}.",
+      "keywords": "partners, partnership, sponsorship, collaborate, collaboration, donate, donation, fund, funding, csr, mou, company, university, onudan, স্পনসর, পার্টনার, অংশীদার, সহযোগিতা, অনুদান, দান",
+      "question": "How can my organization partner with you or sponsor you?",
+      "answer_bn": "Join us পেজে গিয়ে Sponsor বেছে নিন এবং আপনার প্রতিষ্ঠান সম্পর্কে জানান। আমাদের টিম যোগাযোগ করবে। চাইলে {email} ঠিকানায়ও লিখতে পারেন।",
+      "suggested": true,
+      "question_bn": "আমাদের প্রতিষ্ঠান কীভাবে পার্টনার বা স্পনসর হতে পারে?"
+    },
+    {
+      "id": 8,
+      "page": "/events",
+      "answer": "The Events page shows our events with dates and photos. To hear about new ones, leave your email under “Get updates by email” at the bottom of the page.",
+      "keywords": "event, upcoming, next, programme, seminar, workshop, summit, study circle, date, photos, onusthan, ইভেন্ট, অনুষ্ঠান, সেমিনার, কর্মশালা, তারিখ, ছবি",
+      "question": "Which events do you run?",
+      "answer_bn": "Events পেজে আমাদের ইভেন্টগুলোর তারিখ ও ছবি আছে। নতুন ইভেন্টের খবর পেতে পেজের একদম নিচে “Get updates by email” অংশে আপনার ইমেইল দিন।",
+      "suggested": true,
+      "question_bn": "আপনারা কী কী ইভেন্ট করেন?"
+    },
+    {
+      "id": 9,
+      "page": "greenfluence",
+      "answer": "GreenFluence is our national platform where students take on UN Sustainable Development Goals with 90-second video reels. It has its own website. For GreenFluence 2026, a school or college team pays BDT 150 and a university team pays BDT 310.",
+      "keywords": "green fluence, competition, contest, reel, reels, video, sdg, protijogita, গ্রিনফ্লুয়েন্স, প্রতিযোগিতা, রিল, ভিডিও",
+      "question": "What is GreenFluence?",
+      "answer_bn": "GreenFluence আমাদের একটি জাতীয় প্ল্যাটফর্ম। এখানে শিক্ষার্থীরা ৯০ সেকেন্ডের ভিডিও রিলের মাধ্যমে জাতিসংঘের টেকসই উন্নয়ন লক্ষ্যমাত্রা নিয়ে কাজ করে। এর আলাদা ওয়েবসাইট আছে। GreenFluence 2026-এ স্কুল ও কলেজ দলের ফি ১৫০ টাকা, আর বিশ্ববিদ্যালয় দলের ফি ৩১০ টাকা।",
+      "suggested": true,
+      "question_bn": "GreenFluence কী?"
+    },
+    {
+      "id": 10,
+      "page": "/#recognition",
+      "answer": "One of our awards is the Green Apple Environment Award 2025 in London. The home page lists our awards and recognition.",
+      "keywords": "award, won, prize, recognition, achievement, achievements, green apple, puroshkar, orjon, পুরস্কার, অর্জন, স্বীকৃতি",
+      "question": "Which awards have you won?",
+      "answer_bn": "আমাদের একটি পুরস্কার হলো লন্ডনের Green Apple Environment Award 2025। হোম পেজে আমাদের পুরস্কার ও স্বীকৃতির তালিকা আছে।",
+      "suggested": false,
+      "question_bn": "আপনারা কী কী পুরস্কার পেয়েছেন?"
+    },
+    {
+      "id": 11,
+      "page": "/about",
+      "answer": "Yes. We are registered with the Department of Youth Development, under the Ministry of Youth and Sports of Bangladesh.",
+      "keywords": "legal, government, govt, license, real, fake, trust, official, recognised, nibondhito, sorkari, নিবন্ধিত, সরকারি, বৈধ, অনুমোদিত",
+      "question": "Is Earth's Ants officially registered?",
+      "answer_bn": "হ্যাঁ। আমরা বাংলাদেশের যুব ও ক্রীড়া মন্ত্রণালয়ের অধীন যুব উন্নয়ন অধিদপ্তরে নিবন্ধিত।",
+      "suggested": false,
+      "question_bn": "Earth's Ants কি সরকারিভাবে নিবন্ধিত?"
+    },
+    {
+      "id": 12,
+      "page": null,
+      "answer": "We are based in {location}. We also work with institutions in other countries.",
+      "keywords": "location, address, office, located, dhaka, bangladesh, city, thikana, ঠিকানা, অফিস, অবস্থান, ঢাকা, বাংলাদেশ",
+      "question": "Where are you based?",
+      "answer_bn": "আমরা {location} ভিত্তিক সংগঠন। অন্যান্য দেশের প্রতিষ্ঠানের সঙ্গেও আমরা কাজ করি।",
+      "suggested": false,
+      "question_bn": "আপনাদের অবস্থান কোথায়?"
+    },
+    {
+      "id": 13,
+      "page": "/#contact",
+      "answer": "Email {email} or call {phone}. You can also send a message with the contact form.",
+      "keywords": "phone, number, email, mail, call, message, talk, speak, whatsapp, facebook, jogajog, নম্বর, ফোন, ইমেইল, যোগাযোগ, মেসেজ",
+      "question": "How can I contact you?",
+      "answer_bn": "{email} ঠিকানায় ইমেইল করুন অথবা {phone} নম্বরে কল করুন। যোগাযোগ ফর্ম দিয়েও মেসেজ পাঠাতে পারেন।",
+      "suggested": true,
+      "question_bn": "কীভাবে যোগাযোগ করব?"
+    },
+    {
+      "id": 14,
+      "page": "/#leadership",
+      "answer": "Our team has an advisory board, an executive council and departments. The home page shows the people with their photos.",
+      "keywords": "ceo, founder, president, leader, leaders, leadership, advisor, advisors, advisory, executive, members list, people, netritto, টিম, প্রতিষ্ঠাতা, সভাপতি, উপদেষ্টা, নেতৃত্ব",
+      "question": "Who is in the team?",
+      "answer_bn": "আমাদের টিমে উপদেষ্টা পরিষদ, নির্বাহী পরিষদ ও বিভিন্ন বিভাগ আছে। হোম পেজে সবার ছবি ও পরিচিতি দেখতে পাবেন।",
+      "suggested": false,
+      "question_bn": "আপনাদের টিমে কারা আছেন?"
+    },
+    {
+      "id": 15,
+      "page": "/#publications",
+      "answer": "The Publications part of the home page has links to our articles on climate and the environment.",
+      "keywords": "article, publication, publications, research, paper, papers, blog, writing, lekha, gobeshona, লেখা, প্রকাশনা, গবেষণা, প্রবন্ধ",
+      "question": "Where can I read your articles?",
+      "answer_bn": "হোম পেজের Publications অংশে জলবায়ু ও পরিবেশ নিয়ে আমাদের লেখাগুলোর লিংক আছে।",
+      "suggested": false,
+      "question_bn": "আপনাদের লেখা কোথায় পড়তে পারি?"
+    },
+    {
+      "id": 16,
+      "page": "/about#initiatives",
+      "answer": "Shonar Tori is our social enterprise for sustainable living. It works with rural artisans and helps keep Bengal's traditional crafts alive.",
+      "keywords": "sonar tori, shop, store, buy, product, handloom, craft, saree, kinbo, সোনার, তরী, দোকান, পণ্য, শাড়ি",
+      "question": "What is Shonar Tori?",
+      "answer_bn": "সোনার তরী আমাদের টেকসই জীবনধারার একটি সামাজিক উদ্যোগ। এটি গ্রামীণ কারুশিল্পীদের সঙ্গে কাজ করে এবং বাংলার ঐতিহ্যবাহী কারুশিল্প টিকিয়ে রাখতে সাহায্য করে।",
+      "suggested": false,
+      "question_bn": "সোনার তরী কী?"
+    },
+    {
+      "id": 17,
+      "page": "/about#initiatives",
+      "answer": "ANTHROGEN Lab is our research and innovation platform. Young researchers use it to look for practical answers to environmental problems.",
+      "keywords": "anthrogen, laboratory, innovation, science, scientist, ল্যাব, বিজ্ঞান, উদ্ভাবন",
+      "question": "What is ANTHROGEN Lab?",
+      "answer_bn": "ANTHROGEN Lab আমাদের গবেষণা ও উদ্ভাবনের প্ল্যাটফর্ম। এখানে তরুণ গবেষকেরা পরিবেশগত সমস্যার বাস্তব সমাধান খোঁজেন।",
+      "suggested": false,
+      "question_bn": "ANTHROGEN Lab কী?"
+    },
+    {
+      "id": 18,
+      "page": "/about",
+      "answer": "Our network covers more than 100 institutions in 16 countries.",
+      "keywords": "country, institution, network, international, global, abroad, desh, দেশ, প্রতিষ্ঠান, নেটওয়ার্ক, আন্তর্জাতিক",
+      "question": "How many countries and institutions are in your network?",
+      "answer_bn": "আমাদের নেটওয়ার্কে ১৬টি দেশের ১০০টির বেশি প্রতিষ্ঠান আছে।",
+      "suggested": false,
+      "question_bn": "আপনাদের নেটওয়ার্কে কতটি দেশ ও প্রতিষ্ঠান আছে?"
+    }
+  ],
   "team": [
     {
       "id": 1,
@@ -241,6 +423,14 @@
       "dark": "/img/logo-dark.webp",
       "light": "/img/logo-light.webp"
     },
+    "assistant": {
+      "ai": true,
+      "name": "Earth's Ants help",
+      "bubbles": "Want to talk?\nNew here? Ask me anything!",
+      "visible": true,
+      "greeting": "Hello! Ask me about Earth's Ants, or choose a question below.",
+      "greeting_bn": "স্বাগতম! Earth's Ants সম্পর্কে প্রশ্ন করুন, অথবা নিচ থেকে একটি প্রশ্ন বেছে নিন।"
+    },
     "greenfluence": {
       "text": "A national platform where students tackle real-world UN SDG challenges through 90-second video reels, connecting creative pitches with brand partnerships.",
       "image": "/Greenfluence.png",
@@ -283,6 +473,30 @@
       "is_lead": true,
       "date_label": "London, UK • 2025",
       "description": "Earth’s Ants made history as the first Bangladeshi organization to win the prestigious Green Apple Environment Award 2025, presented at the House of Lords, Palace of Westminster, London."
+    },
+    {
+      "id": 12,
+      "image": "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/awards/74884b91-930c-49ad-b561-ba1de078563b.webp",
+      "title": "National Environmental Project Proposal Competition 2026: 1st Place",
+      "is_lead": false,
+      "date_label": "September 2026",
+      "description": "Our proposal for climate-resilient Dhaka, combining Miyawaki micro-forests with permeable infrastructure, won 1st place among 81 submissions in the competition organized by the Department of Environment, Government of Bangladesh. Team: Akib Ahmed Talukder, Md. Mirajul Islam, Rafi Ahamed Fida and Md Shahnoor Mridul."
+    },
+    {
+      "id": 13,
+      "image": "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/awards/52468f1f-66e5-42fe-a55a-d5953eac3850.webp",
+      "title": "Registered with the Department of Youth Development",
+      "is_lead": false,
+      "date_label": "August 2026",
+      "description": "Earth's Ants is officially registered with the Department of Youth Development, Ministry of Youth and Sports, Government of Bangladesh. The certificate was handed over on August 13, 2026."
+    },
+    {
+      "id": 14,
+      "image": "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/awards/2c26500e-6440-4ce6-9b93-4e99a4eb64dc.webp",
+      "title": "ICLEI South Asia Youth for Climate Hackathon 2.0: Finalist",
+      "is_lead": false,
+      "date_label": "November 2026",
+      "description": "Ayesha Ashrafi and Nusaiba Binte Mohiuddin (Team GreenQuest) reached the final jury stage with \"Loop Drain Chain\", a proposal to reduce waterlogging in Dhaka. 13 proposals were chosen from 155 submissions across 7 countries."
     },
     {
       "id": 2,
@@ -367,12 +581,172 @@
   ],
   "events": [
     {
+      "id": 35,
+      "title": "EcoJatra 2026: Exploring Nature, Inspiring Change",
+      "images": [
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/d69c26e6-b45e-4111-8b32-a33f41c95548.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/3965afd5-0ad4-481b-b094-568c6fb2b5a8.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/75cc1fb5-4f94-486e-9992-e2f9038d29b4.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/53d3e440-c1f7-4fc6-bd07-5dc526ec2dfe.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/757c5c9a-3a3f-41ea-ad8b-fe70604e412c.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/3056fe5e-baf0-4e65-964c-4df7d3fb6bcb.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/35648a72-311d-49f4-bf52-554499fc6f61.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/ae926f04-f4cc-438e-8363-09e25577eabe.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/dccc094c-5e71-4978-933f-afec0b985bb3.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/02f4acef-c224-42a2-baa3-0012128023f2.webp"
+      ],
+      "date_label": "December 18, 2026",
+      "description": "The first edition of EcoJatra took a small group of nature enthusiasts to Bangladesh Nature Study Park in Ghorashal, Narsingdi. They practised zero-waste tourism, planted trees and joined outdoor games, a photography contest and a closing circle. Instead of souvenirs, everyone went home with a tree sapling and a reusable tote bag.",
+      "external_url": "https://thedailycampus.com/country-others/288156",
+      "featured_order": null
+    },
+    {
+      "id": 36,
+      "title": "Earth’s Ants at COP31 in Antalya, Türkiye",
+      "images": [
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/14734f7d-87fb-4f03-91d9-eab2e3feade3.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/cc95cef8-635c-4a7b-a99e-54e44e03b559.webp"
+      ],
+      "date_label": "November 9-20, 2026",
+      "description": "Founder & CEO Md. Mirajul Islam and Associate Director Md. Solayman Fahad took part in the 31st United Nations Climate Change Conference as members of Bangladesh's government-nominated delegation.",
+      "external_url": null,
+      "featured_order": null
+    },
+    {
+      "id": 37,
+      "title": "Frontline Futures 2026 Youth Conference: Have Your Say Before COP31",
+      "images": [
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/983e5713-84e6-440b-bcd2-473671f4bb8e.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/3e92385f-1a72-474e-b30e-a6fd559d8696.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/e5f4352c-019e-4721-b4e0-b32af2d8f026.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/f5c9dcd7-15d7-40b3-bae8-5f1b9ad93eed.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/28982152-e87b-4aa7-9a00-d8b066f50dfc.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/c1e85ae6-e042-4e38-9c58-7ea1ef04e3f1.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/da696915-77f1-4e3a-979c-a09adca7b355.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/8fcb2e34-aa71-4445-b53b-cf44ab8c5d59.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/ae2fec5c-006d-4f8a-80f4-0eb1fd291781.webp"
+      ],
+      "date_label": "November 7, 2026",
+      "description": "We hosted an independent national youth climate consultation at Moar, Dhanmondi. Young changemakers, NGO representatives, researchers, teachers and environmental organizations discussed climate challenges and practical solutions ahead of COP31. Md. Jamal Uddin Runu joined as Guest of Honor.",
+      "external_url": null,
+      "featured_order": null
+    },
+    {
+      "id": 38,
+      "title": "National Youth Day 2026 Opening Ceremony",
+      "images": [
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/6ee9aed6-9c13-4040-8d54-12eb318c231c.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/f482c6b9-f0ca-4357-9708-3ff20f2e1080.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/46b9f5ff-7c5c-4972-87d1-c55655ddff6e.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/58260dc9-caa7-47bd-8507-eaa8a61411aa.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/9253992e-6a1b-4dbc-b05c-6e89acdf0906.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/81c9ca01-0c88-4225-ad87-71438cff60b9.webp"
+      ],
+      "date_label": "November 1, 2026",
+      "description": "An 11-member Earth's Ants delegation attended the opening ceremony of National Youth Day 2026 at the Bangladesh-China Friendship Conference Centre in Dhaka. The Honorable President of Bangladesh was the chief guest. The discussions focused on skills, jobs, entrepreneurship and the role of young people in national development.",
+      "external_url": null,
+      "featured_order": null
+    },
+    {
+      "id": 39,
+      "title": "Eco Enthusiasts 2026 at Maple Leaf International School",
+      "images": [
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/a8724930-d02e-4711-891f-bffb2c3b2a8e.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/30171847-ed01-48c2-a1e5-a65f36708bf1.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/b7a96bae-39a6-474c-83f2-29f724e3cb73.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/766ca81c-8977-474b-8c7c-cce93d390d6d.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/ebf6753c-7b7b-47bf-a3e5-470c17201d02.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/43a86ac5-c9b3-4823-bcf1-6d420df71e10.webp"
+      ],
+      "date_label": "October 2026",
+      "description": "As Associate Partner of Eco Enthusiasts 2026, organized with the MLIS Green Club, we ran the student workshop \"The Ant Effect: From the Himalayas to Urban Streets\" on environmental awareness, climate resilience and everyday sustainable actions.",
+      "external_url": null,
+      "featured_order": null
+    },
+    {
+      "id": 40,
+      "title": "NDC 3.0 Youth Consultation at UNICEF Bangladesh",
+      "images": [
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/92eedec1-f4f9-44aa-bd12-d323dee74b54.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/c6dab291-7208-4212-a17e-462d87d9ad57.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/b75811da-d51d-4a4c-9fab-a17ab7128696.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/a1898b1c-dbdc-4778-8b57-353af5ec606c.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/a631fed8-eeac-430e-8c5b-8bb52aa87aa7.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/021e95e6-6822-4800-8c37-f39e369d9e17.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/15ca0da1-8a8a-4e25-9553-bb36701e83c1.webp"
+      ],
+      "date_label": "September 4, 2026",
+      "description": "Chief Operating Officer Nuren Tasnim represented Earth's Ants at the youth consultation on Bangladesh's climate plan (NDC 3.0), organized by the Ministry of Youth and Sports at the UNICEF Bangladesh headquarters. We contributed recommendations on education, health, water and sanitation, and food and nutrition security.",
+      "external_url": null,
+      "featured_order": null
+    },
+    {
+      "id": 41,
+      "title": "Declutter and Donate with Genesis Foundation",
+      "images": [
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/18d1a91f-609f-4ae6-afc8-7bad6ab35dd5.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/ff60dc5a-453a-4914-b57a-26156e48c107.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/d3abdc94-e426-4033-b64d-98f95d944355.webp"
+      ],
+      "date_label": "September 2026",
+      "description": "Together with Genesis Foundation, we completed the second phase of the \"Declutter and Donate\" campaign. Donated clothes were sorted and given to underprivileged families.",
+      "external_url": null,
+      "featured_order": null
+    },
+    {
+      "id": 42,
+      "title": "A Conversation on Biodiversity and Pollution at Jahangirnagar University",
+      "images": [
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/3ee14328-4b7a-46ff-b7fc-3f4fdd2ca21b.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/d5834684-bed8-4ee1-8058-95acebb0565f.webp"
+      ],
+      "date_label": "August 31, 2026",
+      "description": "Our team spent a day exploring the natural landscapes and waterbodies of the Jahangirnagar University campus in Savar. Founding Advisor Prof. Mohammed Jamal Uddin then discussed biodiversity conservation and pollution monitoring with us, and offered suggestions for GreenFluence 2026.",
+      "external_url": null,
+      "featured_order": null
+    },
+    {
+      "id": 43,
+      "title": "Act for Tomorrow 2026: National Outreach Partner",
+      "images": [
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/12133b65-404e-4bd7-a5b8-118d0e92e500.webp"
+      ],
+      "date_label": "August 2026",
+      "description": "As Official Outreach Partner, we helped this campaign reach more than 800 young people from 215 institutions in 53 districts. It was organized by NoboProyash Forum with MGBS Eco & Space Club. 120 trees were planted, and the competitions received 320 quiz, 145 essay and 112 photography entries.",
+      "external_url": null,
+      "featured_order": null
+    },
+    {
+      "id": 44,
+      "title": "Meeting with State Minister Bobby Hajjaj",
+      "images": [
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/5bc01899-3b9c-4fa4-b0b0-91fe1b96675a.webp"
+      ],
+      "date_label": "August 2026",
+      "description": "Our team met Bobby Hajjaj, State Minister for the Ministry of Primary and Mass Education, at his Mohammadpur office. We shared the vision behind Earth's Ants and talked about youth leadership, education and climate action.",
+      "external_url": null,
+      "featured_order": null
+    },
+    {
+      "id": 45,
+      "title": "MoU with Genesis Foundation",
+      "images": [
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/8c97737b-4d64-4781-9298-0ca0672160c1.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/2cab6922-26aa-4705-9984-c645600cb669.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/38d8c724-af41-4ffc-9973-0f318f88b42c.webp"
+      ],
+      "date_label": "August 2026",
+      "description": "Earth's Ants and Genesis Foundation signed a Memorandum of Understanding to work together on environmental action, capacity building, volunteer engagement and community empowerment.",
+      "external_url": null,
+      "featured_order": null
+    },
+    {
       "id": 1,
       "title": "Earth’s Ants Community Meetup",
       "images": [
         "/event_img_1.jpg"
       ],
-      "date_label": "2026",
+      "date_label": "July 2026",
       "description": "Our meetup was more than just a reunion; it was a reminder that Earth's Ants is built on passion, friendship, and a shared vision for a better tomorrow. Every smile, every idea, and every story shared strengthened the bond that unites us as one family dedicated to youth-led environmental action.",
       "external_url": null,
       "featured_order": null
@@ -383,7 +757,7 @@
       "images": [
         "/event_img_2.jpg"
       ],
-      "date_label": "2026",
+      "date_label": "July 2026",
       "description": "Our team sat down with Founding Advisor Prof. Md. Jamal Uddin Runu (Dept. of Environmental Sciences, JU) to refine GreenFluence 2026—a national platform where students tackle real-world UN SDG challenges through 90-second video reels, connecting creative pitches with tangible corporate brand partnerships.",
       "external_url": null,
       "featured_order": null
@@ -444,7 +818,7 @@
       "images": [
         "/event_img_13.jpg"
       ],
-      "date_label": "2026",
+      "date_label": "February 2026",
       "description": "Signed a historic MoU with Students for Environmental Education & Discovery (SEED) led by scholars at Cornell University, marking the launch of Bangladesh’s first structured K–12 Climate Education Framework under an international academic partnership.",
       "external_url": null,
       "featured_order": null
@@ -455,7 +829,7 @@
       "images": [
         "/event_img_14.jpg"
       ],
-      "date_label": "2026",
+      "date_label": "January 2026",
       "description": "Introducing our social enterprise, Shonar Tori (সোনার তরী)—a curated collection of handloom luxury crafted from natural materials, blending Bangladeshi heritage with ethical sustainable fashion powered by rural artisan women.",
       "external_url": "https://www.shonartori.store",
       "featured_order": null
@@ -499,7 +873,7 @@
       "images": [
         "/event_img_28.jpg"
       ],
-      "date_label": "2025",
+      "date_label": "November 2025",
       "description": "Partnering with UNESCO MGIEP on 'Youth as Drivers of Peace' to explore emotional intelligence, social trust, empathy, and the transformative power of education in nurturing compassionate youth changemakers across South Asia.",
       "external_url": null,
       "featured_order": null
@@ -510,7 +884,7 @@
       "images": [
         "/event_img_29.jpg"
       ],
-      "date_label": "2025",
+      "date_label": "November 2025",
       "description": "Partnered with Shomvob under the UNICEF P2E initiative to connect purpose-driven youth with sustainability-driven careers, bridging technical capability with meaningful employment opportunities.",
       "external_url": null,
       "featured_order": null
@@ -521,7 +895,7 @@
       "images": [
         "/event_img_30.jpg"
       ],
-      "date_label": "2025",
+      "date_label": "November 2025",
       "description": "Joined as Bronze Sponsor of the 3rd Ideal Business Festival organized by Ideal Business & Career Club under #The_Comeback_Of_Possibilities, championing youth entrepreneurship, leadership, and eco-innovation.",
       "external_url": null,
       "featured_order": null
@@ -532,7 +906,7 @@
       "images": [
         "/event_img_31.jpg"
       ],
-      "date_label": "2025",
+      "date_label": "November 2025",
       "description": "Official partnership announcement with the Environmental Club of BUP, uniting forces to amplify environmental awareness, support youth sustainability hackathons, and inspire grassroots climate innovation.",
       "external_url": null,
       "featured_order": null
@@ -543,7 +917,7 @@
       "images": [
         "/event_img_32.jpg"
       ],
-      "date_label": "2025",
+      "date_label": "October 2025",
       "description": "NextGen Innovators, led by Earth's Ants member Md. Mofasel, presented their futuristic sustainable urban project 'NextGen Green City (NGGC)' featuring permeable concrete roads, plastic road recycling, solar-turbine hybrid streetlights, and container duplex housing.",
       "external_url": null,
       "featured_order": null
@@ -554,7 +928,7 @@
       "images": [
         "/event_img_33.jpg"
       ],
-      "date_label": "2025",
+      "date_label": "October 2025",
       "description": "Convened at Genesis Foundation Head Office to explore bilateral climate resilience collaborations, youth mobilization pipelines, and joint grassroots community initiatives.",
       "external_url": null,
       "featured_order": 4
@@ -640,7 +1014,7 @@
       "images": [
         "/event_img_49.jpg"
       ],
-      "date_label": "2025",
+      "date_label": "August 2025",
       "description": "Welcomed Dr. Navin Yadav (MBBS, climate activist, former judge at Sustainovate 1.0) to the Advisory Board of Earth's Ants to strengthen cross-border youth empowerment and public health climate advocacy.",
       "external_url": null,
       "featured_order": null
@@ -651,7 +1025,7 @@
       "images": [
         "/event_img_50.jpg"
       ],
-      "date_label": "2025",
+      "date_label": "August 2025",
       "description": "Welcomed Sohag An Nafis (Country Director, Global Entrepreneurship Bootcamp) to the Advisory Board as Thematic Advisor for Legal & International Affairs, advancing institutional governance and youth leadership.",
       "external_url": null,
       "featured_order": null
@@ -722,7 +1096,7 @@
         "/event_img_70.jpg",
         "/event_img_71.jpg"
       ],
-      "date_label": "2025",
+      "date_label": "June 2025",
       "description": "Officially welcomed the newest cohort of environmental changemakers across Bangladesh with strategic leadership training, mission storytelling, and collaborative action workshops.",
       "external_url": null,
       "featured_order": null
@@ -733,7 +1107,7 @@
       "images": [
         "/event_img_72.jpg"
       ],
-      "date_label": "2025",
+      "date_label": "June 2025",
       "description": "Associate Partner at the Scholastica Science Carnival with 2,500+ attendees, hosting the keynote seminar 'CODE RED: Can STEM Save a World on the Edge?' to inspire youth climate innovation.",
       "external_url": null,
       "featured_order": null
@@ -744,8 +1118,94 @@
       "images": [
         "/event_img_73.jpg"
       ],
-      "date_label": "2025",
+      "date_label": "June 2025",
       "description": "Represented by General Secretary Nuren Tasnim in high-level political dialogues holding political party leadership accountable for national afforestation commitments and climate policies.",
+      "external_url": null,
+      "featured_order": null
+    },
+    {
+      "id": 46,
+      "title": "Eco Youth Summit 1.0 at North South University",
+      "images": [
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/ffd70de8-11ac-41ae-8cd7-6ef1cf5cadd3.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/336963d4-e21f-4f02-9027-50f46cb7acbc.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/c8d35abf-8662-436a-b912-2195b22b3845.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/249a60b5-5148-4e07-b1bc-bc9de58cd44d.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/74b5a901-3356-4d25-9dc4-8e6bc0edaa0a.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/202fbc4e-c5d0-4d48-9b1e-181f5ec9a8f7.webp"
+      ],
+      "date_label": "May 26, 2025",
+      "description": "We joined as Strategic Partner of the summit organized by Youth Force Bangladesh and Future Green Network Foundation, in collaboration with the Department of Environment and the ICMA NSU Student Chapter. Founder & CEO Md. Mirajul Islam was a judge for the project and slide presentations.",
+      "external_url": null,
+      "featured_order": null
+    },
+    {
+      "id": 47,
+      "title": "Minds & Bins: Workshop at Dhaka Residential Model College",
+      "images": [
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/b215b99a-52f4-4a43-9415-01653a5bd368.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/ead068fd-2645-416f-8faa-564a9bacfedb.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/3c4f37de-1fd9-426f-9ade-562dc199e441.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/68874b0c-ce77-44e2-a8dd-7a182f2358b1.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/e7fcc958-a27e-42f5-a25a-caf9f8cd9425.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/c9bb6937-9b5b-4cd8-ad8b-86248ab51f81.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/c37e85b4-2c5a-4763-beeb-aa770f0c46cc.webp"
+      ],
+      "date_label": "May 24, 2025",
+      "description": "With the Remians Nature & Earth Club, we held a workshop on noise pollution, environmental psychology and campus cleanliness through games, open discussions and practical activities. Senior Psychologist Rakhi Ganguly of Dhaka Ahsania Mission was the guest speaker.",
+      "external_url": null,
+      "featured_order": null
+    },
+    {
+      "id": 48,
+      "title": "Sustainovate Season 1.0: Summit on Innovative Solutions for a Sustainable Future",
+      "images": [
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/fdfdb145-f28f-47b8-a1a7-23194bc5eaec.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/923f9f48-3bd1-4af8-af43-0cbc05df0dee.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/afd16203-0397-4063-b244-1d67eb8ced52.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/16bc3c31-3ea8-4afc-bb89-9145438799e0.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/106856cf-df0a-441e-a60b-df60bd92848e.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/95170b3c-cd69-44e2-a7f1-6bf6d71cf41c.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/4781b3be-98c4-441b-9b30-a339a9df774b.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/b7786448-818a-4644-bcb7-73e28ba5b698.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/0d5a1801-fb69-45d1-8928-623794f54d59.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/a3976b3d-0145-48f3-98b6-7e4caaae3a77.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/a64852f7-ea0e-4619-b214-c9d819d4a7ff.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/b35269df-e1d8-4fe9-a1ef-4b1442691d35.webp"
+      ],
+      "date_label": "February 22, 2025",
+      "description": "Organized with the Department of Disaster Science and Climate Resilience, University of Dhaka, the grand finale at Nabab Nawab Ali Chowdhury Senate Bhaban brought together over 200 guests, judges and participants. The top 6 teams presented their sustainability ideas to industry experts. A workshop and bootcamp was held on February 10.",
+      "external_url": null,
+      "featured_order": null
+    },
+    {
+      "id": 49,
+      "title": "Graffiti Programme ’24",
+      "images": [
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/b303a234-f0c6-49fe-96de-aeaec435995d.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/98b9fb20-357d-4450-87b0-a8dbd31b2910.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/19e29807-a97b-4c96-9385-d3bfc7ded39a.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/f841497d-91e5-423f-8e66-e825631438af.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/b57a7639-2399-4355-b154-70574a8b27e0.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/ef7b414b-a2f9-480c-917a-459d3a97894a.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/1bc7fca6-5f59-41b6-a314-59ae36dee7f9.webp"
+      ],
+      "date_label": "August 12-14, 2024",
+      "description": "Over three days in August 2024, our team painted walls with messages of freedom, unity and hope for a better Bangladesh.",
+      "external_url": null,
+      "featured_order": null
+    },
+    {
+      "id": 50,
+      "title": "Earth Heritage Carnival 2023",
+      "images": [
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/36a38c8f-047c-4e33-9184-33782111192f.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/7eedda4e-affc-4421-99c9-b0fe5701f078.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/d1086353-2e2c-448e-bc43-a65e6f1d835b.webp",
+        "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/events/5f724deb-22aa-414c-9096-61022f52cecb.webp"
+      ],
+      "date_label": "July 14, 2023",
+      "description": "We joined the BISC Earth Club at Bangladesh International School and College as Associate Partner of their environmental festival, and held an environmental workshop for the students.",
       "external_url": null,
       "featured_order": null
     },
@@ -948,6 +1408,27 @@
     "greenfluence_url": "https://greenfluenceearthsants.com"
   },
   "publications": [
+    {
+      "id": 10,
+      "url": "https://www.linkedin.com/pulse/beyond-fossil-fuels-fenis-solar-ambition-lights-way-bangladesh-lylbc",
+      "image": "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/publications/6bde57e7-c8af-4757-83d1-71b1b13bcbde.webp",
+      "title": "Beyond Fossil Fuels: Feni’s Solar Ambition Lights the Way for Bangladesh",
+      "description": ""
+    },
+    {
+      "id": 11,
+      "url": "https://www.linkedin.com/pulse/innovate-today-nourish-tomorrow-earthsantsorgbd-cwtjc",
+      "image": "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/publications/eb0c0b2d-0481-42f0-aa17-781bd48e7a49.webp",
+      "title": "Innovate Today, Nourish Tomorrow",
+      "description": ""
+    },
+    {
+      "id": 12,
+      "url": "https://www.linkedin.com/posts/earthsantsorgbd_recent-disasters-of-indonesia-article-activity-7515820183186280449-a-Lf",
+      "image": "https://hgtmotzxfyvoluvlfsrv.supabase.co/storage/v1/object/public/media/publications/0490d4be-6a30-488d-a544-a6e416f10129.webp",
+      "title": "An Archipelago in Suspense: Deciphering the Environmental Crisis of Indonesia",
+      "description": ""
+    },
     {
       "id": 1,
       "url": "https://www.linkedin.com/pulse/changing-rhythm-rain-necessary-evil-earthsantsorgbd-gtyhc/?trackingId=9xM5YB9e5%2FIuQpfl6%2Bf9Rw%3D%3D",

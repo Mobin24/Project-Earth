@@ -4,6 +4,7 @@ import ContentProvider from './components/ContentProvider';
 import Navbar from './components/Navbar';
 import SponsorTicker from './components/SponsorTicker';
 import Footer from './components/Footer';
+import Assistant from './components/Assistant';
 import Home from './pages/Home';
 import About from './pages/About';
 import Events from './pages/Events';
@@ -33,6 +34,7 @@ function Site() {
       </main>
       <SponsorTicker />
       <Footer />
+      <Assistant />
       <ScrollManager />
     </ContentProvider>
   );

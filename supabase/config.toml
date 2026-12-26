@@ -1,0 +1,3 @@
+# The website calls this function without a login. The function itself checks the site, the length and the limits.
+[functions.ask]
+verify_jwt = false

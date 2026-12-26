@@ -29,7 +29,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="on-dark bg-forest pb-8 pt-16 text-white sm:pt-20">
+    <footer className="on-dark bg-forest pb-36 pt-16 text-white sm:pb-40 sm:pt-20">
       <div className="wrap">
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-12">
           <div className="lg:col-span-4">

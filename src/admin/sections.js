@@ -12,6 +12,8 @@ import PublicationsSection from '../components/PublicationsSection';
 import SponsorTicker from '../components/SponsorTicker';
 import TestimonialSlider from '../components/TestimonialSlider';
 import WhatWeDo from '../components/WhatWeDo';
+import { assistantPages } from '../data/assistantPages';
+import { AnswerPreview, AssistantPreview } from './AssistantPreview';
 import LogoPreview from './LogoPreview';
 
 // Every part of the website that can be edited, in the order of the home page.
@@ -261,6 +263,41 @@ export const sections = [
           { name: 'button', label: 'Link text', max: 40, hint: 'Such as “Visit the shop”.' },
         ],
       },
+    ],
+  },
+  {
+    id: 'answers',
+    title: 'Assistant answers',
+    item: 'question',
+    table: 'faqs',
+    key: 'faqs',
+    name: 'question',
+    detail: 'answer',
+    note: 'The “Ask us” plant gives these answers. The AI also reads them, so keep them correct.',
+    preview: [AnswerPreview],
+    only: true,
+    fields: [
+      { name: 'question', label: 'Question', required: true, max: 200 },
+      { name: 'answer', type: 'textarea', label: 'Answer', required: true, rows: 5, max: 1500, hint: 'Write {email}, {phone} or {location} to show the details from “Contact and links”.' },
+      { name: 'question_bn', label: 'Question in Bangla (optional)', max: 200 },
+      { name: 'answer_bn', type: 'textarea', label: 'Answer in Bangla (optional)', rows: 5, max: 1500, hint: 'Without it, visitors get the English answer.' },
+      { name: 'keywords', type: 'textarea', label: 'Other words visitors may use', max: 1000, hint: 'With commas between them, in English, Bangla or Banglish. Such as: join, membership, sodosso.' },
+      { name: 'page', type: 'select', label: 'Button under the answer', nullable: true, options: [['', 'No button'], ...assistantPages] },
+      { name: 'suggested', type: 'checkbox', label: 'Offer this question when the assistant opens (the first six are shown)' },
+    ],
+  },
+  {
+    id: 'assistant',
+    title: 'Assistant settings',
+    page: 'assistant',
+    preview: [AssistantPreview],
+    fields: [
+      { name: 'visible', type: 'checkbox', label: 'Show the “Ask us” assistant on the website' },
+      { name: 'ai', type: 'checkbox', label: 'Let the AI (Google Gemini) answer typed questions' },
+      { name: 'name', label: 'Name', required: true, max: 40 },
+      { name: 'greeting', type: 'textarea', label: 'First message', required: true, max: 300 },
+      { name: 'bubbles', type: 'textarea', label: 'What the plant says before the chat opens', rows: 4, max: 300, hint: 'One message on each line. Each is shown once per visit. Leave it empty for a quiet plant.' },
+      { name: 'greeting_bn', type: 'textarea', label: 'First message in Bangla (optional)', max: 300 },
     ],
   },
   {

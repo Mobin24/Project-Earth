@@ -108,6 +108,49 @@
   to { transform: rotate(9deg); }
 }
 
+/* The assistant's plant: it floats, its leaves sway and it blinks */
+.plant-float {
+  animation: plant-float 4s ease-in-out infinite;
+}
+
+.plant-leaves {
+  transform-origin: 48px 64px;
+  animation: plant-sway 3.2s ease-in-out infinite alternate;
+}
+
+.plant--thinking .plant-leaves {
+  animation-duration: 0.5s;
+}
+
+.plant-eyes {
+  transform-origin: 48px 84px;
+  animation: plant-blink 5s linear infinite;
+}
+
+.plant-bubble {
+  filter: drop-shadow(0 0 1px rgb(13 34 20 / 0.35)) drop-shadow(0 6px 12px rgb(13 34 20 / 0.18));
+  transform-origin: calc(100% - 2.5rem) 100%;
+  animation: plant-bubble 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@keyframes plant-bubble {
+  from { opacity: 0; transform: translateY(8px) scale(0.85); }
+}
+
+@keyframes plant-float {
+  50% { transform: translateY(-9px); }
+}
+
+@keyframes plant-sway {
+  from { transform: rotate(-4deg); }
+  to { transform: rotate(5deg); }
+}
+
+@keyframes plant-blink {
+  0%, 95%, 100% { transform: scaleY(1); }
+  97.5% { transform: scaleY(0.1); }
+}
+
 dialog[open] {
   animation: dialog-in 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
